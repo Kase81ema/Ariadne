@@ -13,6 +13,8 @@ Il resto del repository contiene una vecchia app (e-learning, FastAPI + MongoDB)
 | Aggiornamento da Notion | Ogni 15 minuti in orario di lavoro, fermo di notte | 2026-12-02 |
 | Login | Account Google Workspace della scuola | 2026-12-02 |
 | Manutenzione | Team Ariadne | 2026-12-02 |
+| Ambiente di sviluppo | Tabelle Notion reali, nessuna copia. Il sito non è ancora online. Prove sempre in modalità "dry run" prima di scrivere | 2026-12-02 |
+| Ambiente cloud | `ariadne-regia` (token Notion salvato come segreto di rete; chiave Anthropic come variabile `ANTHROPIC_API_KEY`) | 2026-12-02 |
 | Modello AI | Messages API di Anthropic, chiave a consumo; modelli per fasce da configurazione | 2026-12-02 |
 
 ## Tappe
